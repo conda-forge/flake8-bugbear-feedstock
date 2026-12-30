@@ -1,5 +1,5 @@
 {% set name = "flake8-bugbear" %}
-{% set version = "26.12.28" %}
+{% set version = "26.12.30" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: ea6d1576fb42346809405b10fcdf5b98be78aad2030a4fcb8566e54f8008dcb3
+  sha256: bd576bdda398946349b86ea30d127c15a9336d2a4a5b9ddd67c442696c99a5da
 
 build:
   noarch: python
